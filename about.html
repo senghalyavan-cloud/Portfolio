@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>About Me</title>
+<link rel="stylesheet" href="style.css">
+<style>
+
+/* Profile Image Glow */
+.profile{
+width:180px;
+height:180px;
+border-radius:50%;
+margin:20px auto;
+background:linear-gradient(45deg,#00f7ff,#ff00c8);
+padding:5px;
+animation: spin 6s linear infinite;
+}
+
+.profile img{
+width:100%;
+height:100%;
+border-radius:50%;
+object-fit:cover;
+}
+
+@keyframes spin{
+0%{transform:rotate(0deg);}
+100%{transform:rotate(360deg);}
+}
+
+/* Skill Bars */
+.skill{
+margin:20px 0;
+text-align:left;
+width:60%;
+margin-left:auto;
+margin-right:auto;
+}
+
+.skill-name{
+margin-bottom:5px;
+}
+
+.skill-bar{
+height:10px;
+background:rgba(255,255,255,0.1);
+border-radius:10px;
+overflow:hidden;
+}
+
+.skill-fill{
+height:100%;
+width:0;
+background:#00f7ff;
+animation: fillBar 2s forwards;
+}
+
+@keyframes fillBar{
+from{width:0;}
+to{width:var(--skill-width);}
+}
+
+/* Counter Section */
+.counter-box{
+display:flex;
+justify-content:center;
+gap:50px;
+margin-top:50px;
+flex-wrap:wrap;
+}
+
+.counter{
+font-size:40px;
+color:#00f7ff;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="projects.html">Projects</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<section class="center fade-in">
+
+<h1 class="glitch">About Me</h1>
+
+<div class="profile">
+<img src="https://i.imgur.com/6VBx3io.png">
+</div>
+
+<p style="max-width:700px;margin:auto;">
+I'm Yavan Senghal — a passionate creative developer who loves building
+animated, futuristic and high-impact digital experiences.
+I focus on clean UI, powerful effects and next-level interaction.
+</p>
+
+<!-- SKILLS -->
+<h2 style="margin-top:50px;">My Skills</h2>
+
+<div class="skill">
+<div class="skill-name">HTML / CSS</div>
+<div class="skill-bar">
+<div class="skill-fill" style="--skill-width:90%;"></div>
+</div>
+</div>
+
+<div class="skill">
+<div class="skill-name">JavaScript</div>
+<div class="skill-bar">
+<div class="skill-fill" style="--skill-width:80%;"></div>
+</div>
+</div>
+
+<div class="skill">
+<div class="skill-name">C++</div>
+<div class="skill-bar">
+<div class="skill-fill" style="--skill-width:85%;"></div>
+</div>
+</div>
+
+<div class="skill">
+<div class="skill-name">Python</div>
+<div class="skill-bar">
+<div class="skill-fill" style="--skill-width:75%;"></div>
+</div>
+</div>
+
+<!-- COUNTERS -->
+<div class="counter-box">
+
+<div>
+<div class="counter">15+</div>
+<p>Projects</p>
+</div>
+
+<div>
+<div class="counter">2+</div>
+<p>Years Learning</p>
+</div>
+
+<div>
+<div class="counter">100%</div>
+<p>Passion</p>
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>

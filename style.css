@@ -1,0 +1,108 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#000;
+color:white;
+overflow-x:hidden;
+}
+
+/* PARTICLE BACKGROUND */
+#particles-js{
+position:fixed;
+width:100%;
+height:100%;
+z-index:-1;
+}
+
+/* NAVBAR */
+nav{
+display:flex;
+justify-content:center;
+gap:40px;
+padding:20px;
+backdrop-filter:blur(10px);
+}
+
+nav a{
+color:#00f7ff;
+text-decoration:none;
+font-weight:bold;
+position:relative;
+transition:.4s;
+}
+
+nav a:hover{
+text-shadow:0 0 15px #00f7ff;
+}
+
+/* GLITCH TEXT */
+.glitch{
+font-size:60px;
+position:relative;
+color:white;
+animation: glitch 1s infinite;
+}
+
+@keyframes glitch{
+0%{text-shadow:2px 2px red;}
+25%{text-shadow:-2px -2px cyan;}
+50%{text-shadow:2px -2px lime;}
+75%{text-shadow:-2px 2px magenta;}
+100%{text-shadow:2px 2px red;}
+}
+
+/* GLASS CARD */
+.card{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(15px);
+padding:40px;
+margin:40px auto;
+width:300px;
+border-radius:20px;
+transition:.5s;
+}
+
+.card:hover{
+transform:rotateY(15deg) scale(1.1);
+box-shadow:0 0 30px #00f7ff;
+}
+
+/* BUTTON */
+.btn{
+display:inline-block;
+padding:15px 30px;
+border:2px solid #00f7ff;
+border-radius:40px;
+color:#00f7ff;
+text-decoration:none;
+margin-top:20px;
+transition:.4s;
+}
+
+.btn:hover{
+background:#00f7ff;
+color:black;
+box-shadow:0 0 40px #00f7ff;
+transform:scale(1.2);
+}
+
+/* PAGE TRANSITION */
+.fade-in{
+animation: fade 1.5s ease;
+}
+
+@keyframes fade{
+from{opacity:0; transform:translateY(50px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+.center{
+text-align:center;
+padding:100px 20px;
+}
